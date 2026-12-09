@@ -1,12 +1,12 @@
 # querydsl-ktx
 
-[![CI](https://github.com/HarryJhin/querydsl-ktx/actions/workflows/ci.yml/badge.svg)](https://github.com/HarryJhin/querydsl-ktx/actions/workflows/ci.yml)
+[![CI](https://github.com/jujinhyeon/querydsl-ktx/actions/workflows/ci.yml/badge.svg)](https://github.com/jujinhyeon/querydsl-ktx/actions/workflows/ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.harryjhin/querydsl-ktx)](https://central.sonatype.com/artifact/io.github.harryjhin/querydsl-ktx)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.7%2B-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.0%2B-6DB33F.svg?logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[한국어](README.ko.md) | [Documentation](https://harryjhin.github.io/querydsl-ktx/)
+[한국어](README.ko.md) | [Documentation](https://jujinhyeon.github.io/querydsl-ktx/)
 
 **Eliminate 90% of BooleanBuilder boilerplate** in QueryDSL dynamic queries with null-safe infix Kotlin extensions.
 
@@ -78,7 +78,7 @@ class MemberRepository : QuerydslRepository<Member>() {
 | Top-level extensions | Global scope pollution, name clashes |
 | **querydsl-ktx** | Standard, tested, complete |
 
-Extensions are scoped through **interface implementation** -- no global namespace pollution. [Learn more](https://harryjhin.github.io/querydsl-ktx/why/)
+Extensions are scoped through **interface implementation** -- no global namespace pollution. [Learn more](https://jujinhyeon.github.io/querydsl-ktx/why/)
 
 ## Features
 
@@ -98,10 +98,10 @@ Extensions are scoped through **interface implementation** -- no global namespac
 
 | | |
 |---|---|
-| [Installation](https://harryjhin.github.io/querydsl-ktx/getting-started/installation/) | Gradle, Maven setup and module selection |
-| [Quick Start](https://harryjhin.github.io/querydsl-ktx/getting-started/quick-start/) | Write your first dynamic query in 5 minutes |
-| [User Guide](https://harryjhin.github.io/querydsl-ktx/guide/dynamic-queries/) | Dynamic queries, extensions, expressions, Case/When DSL, pagination, bulk DML |
-| [API Reference](https://harryjhin.github.io/querydsl-ktx/api/) | Dokka-generated API documentation |
+| [Installation](https://jujinhyeon.github.io/querydsl-ktx/getting-started/installation/) | Gradle, Maven setup and module selection |
+| [Quick Start](https://jujinhyeon.github.io/querydsl-ktx/getting-started/quick-start/) | Write your first dynamic query in 5 minutes |
+| [User Guide](https://jujinhyeon.github.io/querydsl-ktx/guide/dynamic-queries/) | Dynamic queries, extensions, expressions, Case/When DSL, pagination, bulk DML |
+| [API Reference](https://jujinhyeon.github.io/querydsl-ktx/api/) | Dokka-generated API documentation |
 
 ## Requirements
 
@@ -119,19 +119,19 @@ This project provides an [`llms.txt`](llms.txt) for AI context via [GitMCP](http
 ### Claude Code
 
 ```bash
-claude mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-ktx
+claude mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/jujinhyeon/querydsl-ktx
 ```
 
 ### Codex
 
 ```bash
-codex mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-ktx
+codex mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/jujinhyeon/querydsl-ktx
 ```
 
 ### Gemini CLI
 
 ```bash
-gemini mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-ktx
+gemini mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/jujinhyeon/querydsl-ktx
 ```
 
 ### JSON config (manual)
@@ -141,7 +141,7 @@ gemini mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-k
   "mcpServers": {
     "querydsl-ktx": {
       "command": "npx",
-      "args": ["-y", "@anthropic-ai/mcp-remote@latest", "https://gitmcp.io/HarryJhin/querydsl-ktx/sse"]
+      "args": ["-y", "@anthropic-ai/mcp-remote@latest", "https://gitmcp.io/jujinhyeon/querydsl-ktx/sse"]
     }
   }
 }

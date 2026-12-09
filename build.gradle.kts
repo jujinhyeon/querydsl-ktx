@@ -65,7 +65,7 @@ subprojects {
         pom {
             name.set(project.name)
             description.set("Null-safe infix Kotlin extensions for QueryDSL dynamic queries")
-            url.set("https://github.com/HarryJhin/querydsl-ktx")
+            url.set("https://github.com/jujinhyeon/querydsl-ktx")
             licenses {
                 license {
                     name.set("The Apache License, Version 2.0")
@@ -76,13 +76,13 @@ subprojects {
                 developer {
                     id.set("harryjhin")
                     name.set("Jinhyun Ju")
-                    url.set("https://github.com/HarryJhin")
+                    url.set("https://github.com/jujinhyeon")
                 }
             }
             scm {
-                url.set("https://github.com/HarryJhin/querydsl-ktx")
-                connection.set("scm:git:git://github.com/HarryJhin/querydsl-ktx.git")
-                developerConnection.set("scm:git:ssh://git@github.com/HarryJhin/querydsl-ktx.git")
+                url.set("https://github.com/jujinhyeon/querydsl-ktx")
+                connection.set("scm:git:git://github.com/jujinhyeon/querydsl-ktx.git")
+                developerConnection.set("scm:git:ssh://git@github.com/jujinhyeon/querydsl-ktx.git")
             }
         }
     }

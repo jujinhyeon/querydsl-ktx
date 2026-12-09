@@ -2,7 +2,7 @@
 
 > Null-safe infix Kotlin extensions for QueryDSL dynamic queries. Eliminates manual `BooleanBuilder` null checks by providing eight extension interfaces that turn `if (x != null) builder.and(...)` patterns into declarative infix expressions like `entity.name eq name`. Null arguments are automatically skipped. Works with Spring Boot 3.0+, QueryDSL 5.1.0+, Kotlin 1.7+, Java 17+.
 
-Documentation: https://harryjhin.github.io/querydsl-ktx/
+Documentation: https://jujinhyeon.github.io/querydsl-ktx/
 
 ## The Problem
 

@@ -1,12 +1,12 @@
 # querydsl-ktx
 
-[![CI](https://github.com/HarryJhin/querydsl-ktx/actions/workflows/ci.yml/badge.svg)](https://github.com/HarryJhin/querydsl-ktx/actions/workflows/ci.yml)
+[![CI](https://github.com/jujinhyeon/querydsl-ktx/actions/workflows/ci.yml/badge.svg)](https://github.com/jujinhyeon/querydsl-ktx/actions/workflows/ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.harryjhin/querydsl-ktx)](https://central.sonatype.com/artifact/io.github.harryjhin/querydsl-ktx)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.7%2B-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.0%2B-6DB33F.svg?logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[English](README.md) | [문서 사이트](https://harryjhin.github.io/querydsl-ktx/ko/)
+[English](README.md) | [문서 사이트](https://jujinhyeon.github.io/querydsl-ktx/ko/)
 
 QueryDSL 동적 쿼리의 **BooleanBuilder 보일러플레이트를 90% 제거**하는 null-safe infix Kotlin 확장 라이브러리.
 
@@ -78,7 +78,7 @@ class MemberRepository : QuerydslRepository<Member>() {
 | Top-level 확장 함수 | 글로벌 스코프 오염, 이름 충돌 |
 | **querydsl-ktx** | 표준화, 테스트 완료, 완전한 커버리지 |
 
-확장 함수는 **인터페이스 구현**을 통해 스코프가 제한됩니다 -- 글로벌 네임스페이스 오염 없음. [자세히 보기](https://harryjhin.github.io/querydsl-ktx/ko/why/)
+확장 함수는 **인터페이스 구현**을 통해 스코프가 제한됩니다 -- 글로벌 네임스페이스 오염 없음. [자세히 보기](https://jujinhyeon.github.io/querydsl-ktx/ko/why/)
 
 ## 기능
 
@@ -98,10 +98,10 @@ class MemberRepository : QuerydslRepository<Member>() {
 
 | | |
 |---|---|
-| [설치](https://harryjhin.github.io/querydsl-ktx/ko/getting-started/installation/) | Gradle, Maven 설정 및 모듈 선택 |
-| [빠른 시작](https://harryjhin.github.io/querydsl-ktx/ko/getting-started/quick-start/) | 5분 안에 첫 동적 쿼리 작성 |
-| [사용 가이드](https://harryjhin.github.io/querydsl-ktx/ko/guide/dynamic-queries/) | 동적 쿼리, 확장 인터페이스, Expressions, Case/When DSL, 페이지네이션, Bulk DML |
-| [API 레퍼런스](https://harryjhin.github.io/querydsl-ktx/api/) | Dokka 생성 API 문서 |
+| [설치](https://jujinhyeon.github.io/querydsl-ktx/ko/getting-started/installation/) | Gradle, Maven 설정 및 모듈 선택 |
+| [빠른 시작](https://jujinhyeon.github.io/querydsl-ktx/ko/getting-started/quick-start/) | 5분 안에 첫 동적 쿼리 작성 |
+| [사용 가이드](https://jujinhyeon.github.io/querydsl-ktx/ko/guide/dynamic-queries/) | 동적 쿼리, 확장 인터페이스, Expressions, Case/When DSL, 페이지네이션, Bulk DML |
+| [API 레퍼런스](https://jujinhyeon.github.io/querydsl-ktx/api/) | Dokka 생성 API 문서 |
 
 ## 요구사항
 
@@ -119,19 +119,19 @@ class MemberRepository : QuerydslRepository<Member>() {
 ### Claude Code
 
 ```bash
-claude mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-ktx
+claude mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/jujinhyeon/querydsl-ktx
 ```
 
 ### Codex
 
 ```bash
-codex mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-ktx
+codex mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/jujinhyeon/querydsl-ktx
 ```
 
 ### Gemini CLI
 
 ```bash
-gemini mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-ktx
+gemini mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/jujinhyeon/querydsl-ktx
 ```
 
 ### JSON config (수동 설정)
@@ -141,7 +141,7 @@ gemini mcp add querydsl-ktx -- mcp-remote https://gitmcp.io/HarryJhin/querydsl-k
   "mcpServers": {
     "querydsl-ktx": {
       "command": "npx",
-      "args": ["-y", "@anthropic-ai/mcp-remote@latest", "https://gitmcp.io/HarryJhin/querydsl-ktx/sse"]
+      "args": ["-y", "@anthropic-ai/mcp-remote@latest", "https://gitmcp.io/jujinhyeon/querydsl-ktx/sse"]
     }
   }
 }

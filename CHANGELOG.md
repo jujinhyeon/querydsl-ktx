@@ -57,4 +57,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `llms-full.txt` and `AGENTS.md` updated to reflect the new public API and
   the VitePress documentation toolchain.
 
-[1.2.0]: https://github.com/HarryJhin/querydsl-ktx/compare/v1.1.0...v1.2.0
+[1.2.0]: https://github.com/jujinhyeon/querydsl-ktx/compare/v1.1.0...v1.2.0
