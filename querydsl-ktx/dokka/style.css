@@ -1,7 +1,7 @@
 :root {
     --color-dark: #2b2b2b;
     --default-font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    --dokka-logo-image-url: url('https://raw.githubusercontent.com/HarryJhin/querydsl-ktx/main/querydsl-ktx/dokka/logo-icon.svg');
+    --dokka-logo-image-url: url('https://raw.githubusercontent.com/jujinhyeon/querydsl-ktx/main/querydsl-ktx/dokka/logo-icon.svg');
 }
 
 /* Header */

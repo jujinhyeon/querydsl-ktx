@@ -24,8 +24,8 @@ export default {
       {
         text: `v${version}`,
         items: [
-          { text: '변경 내역', link: 'https://github.com/HarryJhin/querydsl-ktx/releases' },
-          { text: '기여 가이드', link: 'https://github.com/HarryJhin/querydsl-ktx/blob/main/CONTRIBUTING.ko.md' },
+          { text: '변경 내역', link: 'https://github.com/jujinhyeon/querydsl-ktx/releases' },
+          { text: '기여 가이드', link: 'https://github.com/jujinhyeon/querydsl-ktx/blob/main/CONTRIBUTING.ko.md' },
         ],
       },
     ],
@@ -60,7 +60,7 @@ export default {
       ],
     },
     editLink: {
-      pattern: 'https://github.com/HarryJhin/querydsl-ktx/edit/main/docs/ko/:path',
+      pattern: 'https://github.com/jujinhyeon/querydsl-ktx/edit/main/docs/ko/:path',
       text: '이 페이지를 GitHub에서 편집',
     },
     outline: {

@@ -8,19 +8,19 @@
 
 ## Docs
 
-- [Installation](https://harryjhin.github.io/querydsl-ktx/getting-started/installation/): Gradle/Maven setup and module selection
-- [Quick Start](https://harryjhin.github.io/querydsl-ktx/getting-started/quick-start/): First null-safe dynamic query in 5 minutes
-- [Dynamic Queries](https://harryjhin.github.io/querydsl-ktx/guide/dynamic-queries/): Core concept — null means skip condition
-- [Extension Interfaces](https://harryjhin.github.io/querydsl-ktx/guide/extensions/): All 8 interfaces with signatures, SQL examples, null behavior
-- [Pagination & SortSpec](https://harryjhin.github.io/querydsl-ktx/guide/pagination/): slice, page, fetch helpers + SortSpec dynamic ordering
-- [Expressions](https://harryjhin.github.io/querydsl-ktx/guide/expressions/): Reified template wrappers and value wrapping utilities
-- [Case/When DSL](https://harryjhin.github.io/querydsl-ktx/guide/case-dsl/): Kotlin-idiomatic CASE expression builder with null-safe branches
-- [Bulk DML](https://harryjhin.github.io/querydsl-ktx/guide/bulk-dml/): modifying helper with auto flush/clear
-- [Best Practices](https://harryjhin.github.io/querydsl-ktx/guide/best-practices/): Condition object pattern, SortSpec reuse, fetch join count queries, modifying + @Transactional, reverse between
-- [Full API reference (llms-full.txt)](https://raw.githubusercontent.com/HarryJhin/querydsl-ktx/main/llms-full.txt): Complete API signatures and usage examples
+- [Installation](https://jujinhyeon.github.io/querydsl-ktx/getting-started/installation/): Gradle/Maven setup and module selection
+- [Quick Start](https://jujinhyeon.github.io/querydsl-ktx/getting-started/quick-start/): First null-safe dynamic query in 5 minutes
+- [Dynamic Queries](https://jujinhyeon.github.io/querydsl-ktx/guide/dynamic-queries/): Core concept — null means skip condition
+- [Extension Interfaces](https://jujinhyeon.github.io/querydsl-ktx/guide/extensions/): All 8 interfaces with signatures, SQL examples, null behavior
+- [Pagination & SortSpec](https://jujinhyeon.github.io/querydsl-ktx/guide/pagination/): slice, page, fetch helpers + SortSpec dynamic ordering
+- [Expressions](https://jujinhyeon.github.io/querydsl-ktx/guide/expressions/): Reified template wrappers and value wrapping utilities
+- [Case/When DSL](https://jujinhyeon.github.io/querydsl-ktx/guide/case-dsl/): Kotlin-idiomatic CASE expression builder with null-safe branches
+- [Bulk DML](https://jujinhyeon.github.io/querydsl-ktx/guide/bulk-dml/): modifying helper with auto flush/clear
+- [Best Practices](https://jujinhyeon.github.io/querydsl-ktx/guide/best-practices/): Condition object pattern, SortSpec reuse, fetch join count queries, modifying + @Transactional, reverse between
+- [Full API reference (llms-full.txt)](https://raw.githubusercontent.com/jujinhyeon/querydsl-ktx/main/llms-full.txt): Complete API signatures and usage examples
 
 ## Optional
 
-- [Why querydsl-ktx](https://harryjhin.github.io/querydsl-ktx/why/): Alternatives comparison (BooleanBuilder, Specification, top-level extensions, hand-rolled helpers)
-- [API Reference (Dokka)](https://harryjhin.github.io/querydsl-ktx/api/): Generated KDoc API documentation
-- [GitHub Repository](https://github.com/HarryJhin/querydsl-ktx): Source code, issues, milestones
+- [Why querydsl-ktx](https://jujinhyeon.github.io/querydsl-ktx/why/): Alternatives comparison (BooleanBuilder, Specification, top-level extensions, hand-rolled helpers)
+- [API Reference (Dokka)](https://jujinhyeon.github.io/querydsl-ktx/api/): Generated KDoc API documentation
+- [GitHub Repository](https://github.com/jujinhyeon/querydsl-ktx): Source code, issues, milestones

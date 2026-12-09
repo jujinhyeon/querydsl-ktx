@@ -39,7 +39,7 @@ querydsl-ktx-spring-boot-starter/      # 편의 aggregator (위 두 모듈 통�
 ## Development Workflow
 
 ```
-1. 마일스톤 확인 → gh api repos/HarryJhin/querydsl-ktx/milestones
+1. 마일스톤 확인 → gh api repos/jujinhyeon/querydsl-ktx/milestones
 2. 이슈 선택 → gh issue list --milestone "<마일스톤명>"
 3. 구현 + 테스트
    a. 단위 테스트: null 4조합 (this-null, arg-null, both-null, both-non-null)

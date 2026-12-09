@@ -11,7 +11,7 @@ hero:
       link: /getting-started/installation
     - theme: alt
       text: View on GitHub
-      link: https://github.com/HarryJhin/querydsl-ktx
+      link: https://github.com/jujinhyeon/querydsl-ktx
 
 features:
   - title: Null-safe by Design

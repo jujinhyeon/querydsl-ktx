@@ -11,7 +11,7 @@ hero:
       link: /ko/getting-started/installation
     - theme: alt
       text: GitHub에서 보기
-      link: https://github.com/HarryJhin/querydsl-ktx
+      link: https://github.com/jujinhyeon/querydsl-ktx
 
 features:
   - title: 기본적으로 Null-Safe

@@ -24,8 +24,8 @@ export default {
       {
         text: `v${version}`,
         items: [
-          { text: 'Changelog', link: 'https://github.com/HarryJhin/querydsl-ktx/releases' },
-          { text: 'Contributing', link: 'https://github.com/HarryJhin/querydsl-ktx/blob/main/CONTRIBUTING.md' },
+          { text: 'Changelog', link: 'https://github.com/jujinhyeon/querydsl-ktx/releases' },
+          { text: 'Contributing', link: 'https://github.com/jujinhyeon/querydsl-ktx/blob/main/CONTRIBUTING.md' },
         ],
       },
     ],
@@ -60,7 +60,7 @@ export default {
       ],
     },
     editLink: {
-      pattern: 'https://github.com/HarryJhin/querydsl-ktx/edit/main/docs/en/:path',
+      pattern: 'https://github.com/jujinhyeon/querydsl-ktx/edit/main/docs/en/:path',
       text: 'Edit this page on GitHub',
     },
   },
